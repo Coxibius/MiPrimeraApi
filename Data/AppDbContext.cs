@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using MiPrimeraApi.Models; // Ojo con este nombre
+using MiPrimeraApi.Models; 
 
 namespace MiPrimeraApi.Data
 {
@@ -7,7 +7,6 @@ namespace MiPrimeraApi.Data
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        // Aquí irán tus tablas. Por ejemplo, creemos una de prueba "Producto"
         public DbSet<Producto> Productos { get; set; }
     }
 }
